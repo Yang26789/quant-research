@@ -1,0 +1,18 @@
+{
+  "id": "H01",
+  "hypothesis": "在预设含正自相关的合成市场中，从历史收盘变化提取的动量策略，在佣金与滑点后优于空仓。最终保留段须至少有 20 笔成交、净收益超过 0.5%，且前后半段权益增量均为正；任一失败即不通过。",
+  "seed": 20261229,
+  "data_version": "synthetic-ar-integer-v1",
+  "train_bars": 360,
+  "validation_bars": 180,
+  "test_bars": 180,
+  "embargo_bars": 1,
+  "label_horizon_bars": 0,
+  "windows": [1, 3],
+  "initial_cash": 10000,
+  "quantity": 50,
+  "commission_bps": 4,
+  "slippage_bps": 3,
+  "min_test_fills": 20,
+  "min_test_return": 0.005
+}
